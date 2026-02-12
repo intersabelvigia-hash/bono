@@ -1,0 +1,7 @@
+{
+  "name": "BonoCanje QR - Gestión de Bonos",
+  "description": "Aplicación profesional para el canje de bonos de regalo mediante códigos QR, con seguimiento de facturas, saldos parciales e historial de transacciones.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
